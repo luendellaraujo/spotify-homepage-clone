@@ -1,0 +1,283 @@
+/* Importação da fonte Poppins do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Reset básico para todos os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos do body */
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Container principal */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Estilos do menu lateral */
+.sidebar {
+    width: 300px;
+    background-color: #121212;
+    padding: 10px;
+    padding-bottom: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Estilo do ícone do logo */
+.nav-logo i {
+    font-size: 24px; /* Tamanho do ícone */
+}
+
+/* Estilos da seção da biblioteca */
+.nav-library {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Estilos do ícone e texto da biblioteca */
+.nav-library i,
+.nav-library p {
+    color: #B7B3B6;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Estilos das seções de playlist e podcast */
+.nav-playlist,
+.nav-podcast {
+    background-color: #242424;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+/* Estilos dos botões de playlist e podcast */
+.nav-playlist button,
+.nav-podcast button {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 6px 10px;
+    margin-top: 16px;
+    cursor: pointer;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+/* Estilos do texto das seções */
+.nav-playlist p,
+.nav-podcast p {
+    font-size: 12px;
+}
+
+/* Rodapé da sidebar */
+.nav-footer {
+    margin-top: auto; /* Empurra para o final do container */
+}
+
+/* Estilos dos links do rodapé */
+.nav-footer a {
+    color: #a7a7a7;
+    text-decoration: none;
+    font-size: 12px;
+    margin-right: 12px;
+    margin-bottom: 8px;
+}
+
+/* Estilo do botão de idioma */
+.nav-lang-button {
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 8px 12px;
+    margin-top: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+/* Estilos da área principal */
+main {
+    padding: 24px;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+/* Estilos do cabeçalho principal */
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Estilos da barra de pesquisa */
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: #242424;
+    padding: 8px 16px;
+    border-radius: 20px;
+    width: 30%;
+}
+
+/* Estilos do input de pesquisa */
+.search-bar input {
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    width: 100%;
+    margin-left: 10px;
+    outline: none;
+}
+
+/* Estilos do link do cabeçalho */
+header a {
+    text-decoration: none;
+    color: #B7B3B6;
+    margin-right: 10px;
+}
+
+/* Efeito hover no link */
+header a:hover {
+    color: #fff;
+}
+
+/* Estilos do botão do cabeçalho */
+header button {
+    border-radius: 20px;
+    color: #000;
+    border: none;
+    padding: 12px 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Efeito hover no botão */
+header button:hover {
+    background-color: #1DB954;
+}
+
+/* Container principal dos cards organizados em grid */
+.artists-grid,
+.albums-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+/* Cards de artistas e álbuns */
+.artist-card,
+.album-card {
+    width: 200px;
+    height: 250px;
+    background-color: #181818;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Área da imagem dentro do card */
+.artist-card .card-img,
+.album-card .card-img {
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+}
+
+/* Títulos dos cards */
+.artist-card .card-content h3,
+.album-card .card-content h3 {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+/* Textos secundários dos cards */
+.artist-card .card-content p,
+.album-card .card-content p {
+    font-size: 12px;
+    color: #B7B3B6;
+    font-weight: 500;
+}
+
+/* Efeito hover nos cards */
+.artist-card:hover,
+.album-card:hover {
+    background-color: #282828;
+}
+
+/* Imagens dos artistas */
+.artist-card img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    margin-bottom: 6px;
+}
+
+/* Imagens dos álbuns */
+.album-card img {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 6px;
+}
+
+/* Estilos do container para os conteúdos */
+.content {
+    margin-top: 40px;
+}
+
+/* Estilo dos títulos de seção (ex: "Artistas populares") */
+.content h2 {
+    margin-bottom: 10px;
+}
+
+/* Estilos do banner fixo no rodapé */
+.banner {
+    position: fixed; /* Fixa o banner na tela */
+    bottom: 0; /* Cola na parte de baixo */
+    right: 0; /* Cola na direita */
+    left: 0;  /* Cola na esquerda */
+    background: linear-gradient(90deg, #AF2896, #509BF5);
+    padding: 8px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Título do banner */
+.banner h2 {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Texto do banner */
+.banner p {
+    font-size: 10px;
+    font-weight: 300;
+}
+
+/* Botão do banner */
+.banner button {
+    border-radius: 20px;
+    color: #000;
+    border: none;
+    padding: 12px 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Efeito hover no botão */
+.banner button:hover {
+    background-color: #0caa43;
+}

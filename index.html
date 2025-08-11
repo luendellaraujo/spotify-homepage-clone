@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+     <!-- Importação do Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Spotify</title>
+</head>
+
+<body>
+    <!-- Container principal que envolve toda a aplicação -->
+    <div class="container">
+
+        <!-- Barra lateral de navegação -->
+        <nav class="sidebar">
+
+            <!-- Logo do Spotify -->
+            <div class="nav-logo">
+                <i class="fa-brands fa-spotify"></i> <!-- Ícone do Spotify -->
+            </div>
+
+            <!-- Seção da biblioteca do usuário -->
+            <div class="nav-library">
+                <i class="fa-solid fa-book"></i> <!-- Ícone de livro -->
+                <p>Sua Biblioteca</p>
+            </div>
+
+            <!-- Seção para criar playlist -->
+            <div class="nav-playlist">
+                <h5>Crie sua Primeira Playlist</h5>
+                <p>É fácil, vamos te ajudar</p>
+                <button>Criar Playlist</button> <!-- Botão de ação -->
+            </div>
+
+            <!-- Seção para seguir podcasts -->
+            <div class="nav-podcast">
+                <h5>Que tal seguir um Podcast</h5>
+                <p>Avisaremos você sobre nossos episódios</p>
+                <button>Explore Podcast</button> <!-- Botão de ação -->
+            </div>
+            
+            <!-- Links de rodapé da navegação -->
+            <div class="nav-footer">
+                <a href="#">Legal</a>
+                <a href="#">Centro de Privacidade</a>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Cookies</a>
+                <a href="#">Sobre Anúncios</a>
+                <a href="#">Acessibilidade</a>
+            </div>
+
+             <!-- Botão para seleção de idioma -->
+            <button class="nav-lang-button">
+                <i class="fa-solid fa-globe"></i> <!-- Ícone de globo -->
+                Português do Brasil
+            </button>
+        </nav>
+
+        <!-- Conteúdo principal da página -->
+        <main>
+
+            <!-- Cabeçalho com barra de pesquisa e ações de usuário -->
+            <header>
+                <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i> <!-- Ícone de lupa -->
+                <input placeholder="O que você quer ouvir?"> <!-- Campo de busca -->
+                </div>
+                <div>
+                <a href="#">Inscrever-se</a> <!-- Link para inscrição  -->
+                <button>Entrar</button> <!-- Botão de login -->
+                </div>
+            </header>
+
+            <!-- Seção de conteúdo com artistas e álbuns -->
+            <section class="content">
+                <h2>Artistas Populares</h2>
+                <div class="artists-grid">
+                    <!-- Inserir dados com JS -->
+                </div>
+
+                <h2>Álbuns Populares</h2>
+                <div class="albums-grid">
+                    <!-- Inserir dados com JS -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+     <!-- Banner promocional no rodapé -->
+    <div class="banner">
+        <div>
+            <h2>Testar o Premium de graça</h2>
+            <p>Inscreva-se para curtir músicas ilimitadas só com alguns anúncios. Não precisa de um cartão de crédito.
+            </p>
+        </div>
+        <div>
+            <button>Inscreva-se grátis</button> <!-- Botão de ação -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
